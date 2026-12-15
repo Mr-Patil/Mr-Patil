@@ -2,7 +2,7 @@
 
 **Data analyst** who turns messy data into decisions: credit risk and churn models, cloud data pipelines, and business dashboards.
 
-🌐 [Portfolio](https://mr-patil.github.io/MangeshTheAnalyst.github.io/) · 📄 [Resume](https://mr-patil.github.io/MangeshTheAnalyst.github.io/images/MANGESH%20PATIL%20RESUME.pdf)
+🌐 [Portfolio](https://mr-patil.github.io/MangeshTheAnalyst.github.io/) 
 
 **Tools:** Python (pandas, scikit-learn, XGBoost, PySpark) · SQL · Power BI · Tableau · Azure (Data Lake, Databricks) · Excel
 
