@@ -17,4 +17,4 @@
 | [Netflix recommender](https://github.com/Mr-Patil/Netflix-recommendation-system) | Hybrid recommender: SVD collaborative filtering (RMSE 0.87) + TF-IDF content similarity | Python, Surprise |
 | [Dashboards](https://github.com/Mr-Patil/dashboards) | Call centre, retention, diversity & inclusion and streaming dashboards | Power BI, Tableau |
 
-More: [Certifications](https://github.com/Mr-Patil/Certifications)
+More: [ML mini projects](https://github.com/Mr-Patil/ml-mini-projects) · [Certifications](https://github.com/Mr-Patil/Certifications)
